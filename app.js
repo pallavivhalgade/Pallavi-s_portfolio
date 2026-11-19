@@ -126,5 +126,5 @@ dialog.addEventListener('click', e => { const r = dialog.getBoundingClientRect()
 dialog.addEventListener('close', () => { document.body.style.overflow = ''; previousFocus?.focus({ preventScroll: true }); });
 let toastTimeout;
 function toast(message) { clearTimeout(toastTimeout); $('#toast').textContent = message; $('#toast').classList.add('visible'); toastTimeout = setTimeout(() => $('#toast').classList.remove('visible'), 3500); }
-$('#copy-email').addEventListener('click', async () => { try { await navigator.clipboard.writeText('pallavivhalgade@gmail.com'); toast('Email address copied. Let’s connect!'); } catch { toast('Email: pallavivhalgade@gmail.com'); } });
+$('#copy-email').addEventListener('click', async () => { try { await navigator.clipboard.writeText('vhalgadepallavi45@gmail.com'); toast('Email address copied. Let’s connect!'); } catch { toast('Email: vhalgadepallavi45@gmail.com'); } });
 $('#year').textContent = new Date().getFullYear();
