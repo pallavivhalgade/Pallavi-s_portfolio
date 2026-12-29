@@ -6,7 +6,7 @@ A responsive portfolio covering Generative AI, agentic workflows, Python develop
 
 ## Editing
 
-- `index.html`: profile, five projects, experience, eighteen linked skills and seven credential entries.
+- `index.html`: profile, six projects, experience, eighteen linked skills and seven credential entries.
 - `portfolio.css`: current blue/ink visual system, Space Grotesk headings, responsive composition and light/dark surfaces.
 - `immersive.css`: shared components and accessibility/motion foundations.
 - `project-models.css`: code-native project illustrations.
@@ -17,6 +17,8 @@ A responsive portfolio covering Generative AI, agentic workflows, Python develop
 The page uses `pv-studio-theme` for its light/dark preference. Older style files remain for reference and are not loaded.
 
 ## Content and evidence
+
+SmartCache AI is the featured LLM infrastructure project, with a live demo, source and benchmark report.
 
 Keep titles, dates, qualifications and project claims grounded in supplied records. Previews identify sample data, test data and illustrations. The résumé PDF is maintained separately. Credential cards publish metadata without private certificate PDFs or personal credential IDs; the supplied public Drive participation certificate is linked.
 
