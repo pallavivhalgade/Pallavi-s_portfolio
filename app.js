@@ -17,9 +17,39 @@ function updateNavigation() { let active; for (const section of sections) { if (
 window.addEventListener('scroll', () => { if (!scrollQueued) { scrollQueued = true; requestAnimationFrame(updateNavigation); } }, { passive: true }); updateNavigation();
 document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => { const filter = button.dataset.filter; let count = 0; document.querySelectorAll('[data-filter]').forEach(b => { b.classList.toggle('active', b === button); b.setAttribute('aria-pressed', String(b === button)); }); document.querySelectorAll('.project-card').forEach(card => { card.hidden = filter !== 'all' && !card.dataset.category.split(' ').includes(filter); if (!card.hidden) count++; }); $('.project-count').textContent = `${count} ${count === 1 ? 'project' : 'projects'}`; }));
 const projects = {
+  "smartcache": {
+    "title": "SmartCache AI",
+    "label": "01 / LLM INFRASTRUCTURE · OBSERVABILITY",
+    "description": "A cloud-hosted, multi-tenant LLM caching and observability platform that reduces redundant generation requests while demonstrating safe reuse and tenant isolation.",
+    "features": [
+      "FastAPI checks exact cache entries and then guarded semantic candidates using PostgreSQL, pgvector and pinned 384-dimensional MiniLM vectors; misses use Groq generation.",
+      "PostgreSQL Row-Level Security, separate restricted database logins, cache compatibility and expiry prevent inappropriate reuse between public demo companies.",
+      "Request playground, session analytics and request logs show measured latency and reported provider tokens separately from estimated savings.",
+      "Ten controlled warm-cache requests (five exact, five semantic) returned with zero new generation calls and approximately 4,640 estimated tokens avoided. Offline evaluation repeated 42 non-exact cases across five thresholds and two modes for 10,500 decisions."
+    ],
+    "note": "The public demo uses fictional support policies and seven reviewed precomputed question embeddings. Warm-cache results are not a general production hit rate; offline repeated decisions are not independent prompts. No customer onboarding or arbitrary semantic retrieval is claimed.",
+    "links": [
+      [
+        "Open live demo",
+        "https://smartcache-ai.vercel.app/"
+      ],
+      [
+        "Explore source",
+        "https://github.com/pallavivhalgade/smartcache-ai"
+      ],
+      [
+        "Read benchmark and architecture",
+        "https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/RELEASE_VERIFICATION.md"
+      ],
+      [
+        "API reference",
+        "https://smartcache-ai.vercel.app/docs"
+      ]
+    ]
+  },
   "career": {
     "title": "CareerPilot AI",
-    "label": "01 / GENERATIVE AI · CAREER PREPARATION",
+    "label": "02 / GENERATIVE AI · CAREER PREPARATION",
     "description": "A career preparation workspace combining resume matching, interview practice, seven-day plans and contextual coaching.",
     "features": [
       "A LangGraph workflow connects resume matching, skill gaps, retrieval, planning and verification.",
@@ -40,7 +70,7 @@ const projects = {
   },
   "driver": {
     "title": "DriverGuard AI",
-    "label": "02 / COMPUTER VISION · ANDROID",
+    "label": "03 / COMPUTER VISION · ANDROID",
     "description": "A college-project prototype combining on-device computer vision with driver fatigue and distraction signals.",
     "features": [
       "Google ML Kit face analysis and TensorFlow Lite yawn inference feed a timing and threshold policy.",
@@ -61,7 +91,7 @@ const projects = {
   },
   "interview": {
     "title": "Interview Prep Agent",
-    "label": "03 / LLM + NLP · INTERVIEW PREPARATION",
+    "label": "04 / LLM + NLP · INTERVIEW PREPARATION",
     "description": "A Python application that uses a resume and target job description to make interview preparation more focused.",
     "features": [
       "Resume–job semantic matching with Sentence Transformers and cosine similarity.",
@@ -82,7 +112,7 @@ const projects = {
   },
   "health": {
     "title": "Smart Health Appointment",
-    "label": "04 / DJANGO · INTERNSHIP PROJECT",
+    "label": "05 / DJANGO · INTERNSHIP PROJECT",
     "description": "A healthcare appointment-booking application developed during my Python and Django internship at Manasvi Tech Solutions.",
     "features": [
       "Patient and doctor dashboards support appointment booking and management.",
@@ -103,7 +133,7 @@ const projects = {
   },
   "learnmate": {
     "title": "LearnMate",
-    "label": "05 / IBM CLOUD · LEARNING PATHWAYS",
+    "label": "06 / IBM CLOUD · LEARNING PATHWAYS",
     "description": "An AI learning-path advisor developed during the Edunet Foundation AI & Cloud internship, leveraging IBM SkillsBuild and IBM Cloud.",
     "features": [
       "IBM watsonx and Granite foundation models support personalized course recommendations.",
