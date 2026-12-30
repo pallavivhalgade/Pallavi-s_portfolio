@@ -7,14 +7,13 @@ A responsive portfolio covering Generative AI, agentic workflows, Python develop
 ## Editing
 
 - `index.html`: profile, six projects, experience, eighteen linked skills and seven credential entries.
-- `portfolio.css`: current blue/ink visual system, Space Grotesk headings, responsive composition and light/dark surfaces.
-- `immersive.css`: shared components and accessibility/motion foundations.
+- `beige.css`: current ivory, sand and espresso visual system; serif headings, self-hosted Inter, responsive layouts and warm light/dark themes.
 - `project-models.css`: code-native project illustrations.
 - `app.js`: project dialogs, navigation, theme and contact interactions.
 - `certifications.js`: independent credential filtering.
-- `immersive.js`, `portrait.js`, `technologies.js`: pointer and scroll interactions with reduced-motion support.
+- `immersive.js`: progressive section reveals and reading progress with reduced-motion support.
 
-The page uses `pv-studio-theme` for its light/dark preference. Older style files remain for reference and are not loaded.
+The page uses `pv-beige-theme` for its light/dark preference. Older style and 3D files remain for reference and are not loaded. Project and credential filters, keyboard-accessible project dialogs, native experience accordions and mobile navigation remain available.
 
 ## Content and evidence
 
@@ -26,6 +25,6 @@ Keep titles, dates, qualifications and project claims grounded in supplied recor
 
 Serve this directory with a static HTTP server. All assets use relative paths. Original font, icon and Three.js licences remain under `assets/`.
 
-## 3D animation
+## Design
 
-The opening portrait now includes a real Three.js neural globe with orbiting nodes, drag/keyboard rotation and a pause control. `hero-scene.js` owns this renderer and its lifecycle; `three-d-effects.css` adds floating portrait and project-preview motion. The renderer stops off screen and in hidden tabs, caps pixel ratio and frame rate, remembers a pause preference, and renders a static scene for reduced-motion users. A CSS 3D illustration remains visible when WebGL is unavailable. No external model downloads or new libraries are required.
+The opening uses an arched portrait and a clear introduction. Featured projects combine implementation details with screenshots and labeled workflow illustrations. A diagram of the engineering approach replaces the ornamental 3D playground. The page loads no Three.js renderer, wallpaper or continuous animation. The default palette is beige, with an optional warm dark theme.
