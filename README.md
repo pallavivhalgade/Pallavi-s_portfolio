@@ -28,3 +28,11 @@ Serve this directory with a static HTTP server. All assets use relative paths. O
 ## Design
 
 The opening uses an arched portrait and a clear introduction. Featured projects combine implementation details with screenshots and labeled workflow illustrations. A diagram of the engineering approach replaces the ornamental 3D playground. The page loads no Three.js renderer, wallpaper or continuous animation. The default palette is beige, with an optional warm dark theme.
+
+## SmartCache maintenance — 30 December 2026
+
+The SmartCache entry reflects both fictional tenants, grounded Groq response planning,
+reviewed semantic reuse and bounded tenant-specific connection pools. Its details link
+to the [current architecture and verification record](https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/MAINTENANCE_2026-12-30.md).
+The 340 checks and 120-request workload are offline regression evidence, not independent
+accuracy or hosted capacity measurements. Other portfolio projects are unchanged.

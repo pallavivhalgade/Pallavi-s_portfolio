@@ -23,11 +23,11 @@ const projects = {
     "description": "A cloud-hosted, multi-tenant LLM caching and observability platform that reduces redundant generation requests while demonstrating safe reuse and tenant isolation.",
     "features": [
       "FastAPI routes stable policies directly, checks exact cache and equivalent support intentions in PostgreSQL, and uses Groq to plan validated facts on eligible misses. Reviewed MiniLM questions also use pgvector.",
-      "PostgreSQL Row-Level Security, separate restricted database logins, cache compatibility and expiry prevent inappropriate reuse between public demo companies.",
+      "Northstar uses a 30-day policy and Harbor a 14-day policy. PostgreSQL Row-Level Security, separate restricted logins, cache compatibility and expiry keep their records separate. Public commerce requests use bounded, credential-specific warm connection pools.",
       "Request playground, session analytics and request logs show measured latency and reported provider tokens separately from estimated savings.",
       "340 offline checks (170 distinct questions across two tenants) passed after fixes, with zero observed false semantic hits in those development sets. A separate 120-request warm-cache burst at concurrency 10 passed using an in-memory adapter with zero real provider calls."
     ],
-    "note": "Fictional retail policies, constrained Groq response planning, conservative intent matching and reviewed embeddings. Regression results use stubbed provider/persistence boundaries and are not an independent estimate of production accuracy or hosting capacity. No real customer onboarding or arbitrary semantic retrieval.",
+    "note": "Fictional retail policies, constrained Groq response planning, conservative intent matching and reviewed embeddings. The 30 December maintenance rerun reproduced the 300 primary checks, 40 follow-up checks and 120-request in-memory workload. These use stubbed provider/persistence boundaries and are not an independent estimate of production accuracy or hosting capacity; isolated PostgreSQL tests were not rerun in that maintenance session. No real customer onboarding or arbitrary semantic retrieval.",
     "links": [
       [
         "Open live demo",
@@ -38,8 +38,8 @@ const projects = {
         "https://github.com/pallavivhalgade/smartcache-ai"
       ],
       [
-        "Read benchmark and architecture",
-        "https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/commerce_report.json"
+        "Read current architecture and verification",
+        "https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/MAINTENANCE_2026-12-30.md"
       ],
       [
         "API reference",
