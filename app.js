@@ -22,12 +22,12 @@ const projects = {
     "label": "01 / LLM INFRASTRUCTURE · OBSERVABILITY",
     "description": "A cloud-hosted, multi-tenant LLM caching and observability platform that reduces redundant generation requests while demonstrating safe reuse and tenant isolation.",
     "features": [
-      "FastAPI checks exact cache entries and then guarded semantic candidates using PostgreSQL, pgvector and pinned 384-dimensional MiniLM vectors; misses use Groq generation.",
+      "FastAPI routes stable policies directly, checks exact cache and equivalent support intentions in PostgreSQL, and uses Groq to plan validated facts on eligible misses. Reviewed MiniLM questions also use pgvector.",
       "PostgreSQL Row-Level Security, separate restricted database logins, cache compatibility and expiry prevent inappropriate reuse between public demo companies.",
       "Request playground, session analytics and request logs show measured latency and reported provider tokens separately from estimated savings.",
-      "Ten controlled warm-cache requests (five exact, five semantic) returned with zero new generation calls and approximately 4,640 estimated tokens avoided. Offline evaluation repeated 42 non-exact cases across five thresholds and two modes for 10,500 decisions."
+      "340 offline checks (170 distinct questions across two tenants) passed after fixes, with zero observed false semantic hits in those development sets. A separate 120-request warm-cache burst at concurrency 10 passed using an in-memory adapter with zero real provider calls."
     ],
-    "note": "The public demo uses fictional support policies and seven reviewed precomputed question embeddings. Warm-cache results are not a general production hit rate; offline repeated decisions are not independent prompts. No customer onboarding or arbitrary semantic retrieval is claimed.",
+    "note": "Fictional retail policies, constrained Groq response planning, conservative intent matching and reviewed embeddings. Regression results use stubbed provider/persistence boundaries and are not an independent estimate of production accuracy or hosting capacity. No real customer onboarding or arbitrary semantic retrieval.",
     "links": [
       [
         "Open live demo",
@@ -39,7 +39,7 @@ const projects = {
       ],
       [
         "Read benchmark and architecture",
-        "https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/RELEASE_VERIFICATION.md"
+        "https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/commerce_report.json"
       ],
       [
         "API reference",
