@@ -48,23 +48,28 @@ const projects = {
     ]
   },
   "career": {
-    "title": "CareerPilot AI",
-    "label": "02 / GENERATIVE AI · CAREER PREPARATION",
-    "description": "A career preparation workspace combining resume matching, interview practice, seven-day plans and contextual coaching.",
+    "title": "CareerPilot AI 2.0",
+    "label": "02 / GENERATIVE AI · CAREER INTELLIGENCE",
+    "description": "A GenAI career assistant that combines ATS-style résumé matching, skill-gap analysis, seven-day study plans, personalized interview evaluation and context-aware coaching.",
     "features": [
-      "A LangGraph workflow connects resume matching, skill gaps, retrieval, planning and verification.",
-      "Chroma vector search and BM25 keyword retrieval provide context, with cross-encoder reranking.",
-      "A React interface connects to a FastAPI backend, with local models through Ollama and LangChain."
+      "The full local FastAPI/Python workflow uses LangChain and LangGraph, ChromaDB semantic embeddings, BM25 keyword retrieval, reciprocal rank fusion and cross-encoder reranking, with per-user retrieval isolation.",
+      "Local document intelligence uses Tesseract OCR for scanned PDFs and images. Digital documents use embedded text, and OCR results can be reviewed before analysis.",
+      "The hosted Vercel path uses Groq model inference, Neon PostgreSQL-backed accounts and histories, and browser OCR with PDF.js/Tesseract.js. Hosted retrieval uses lexical BM25 and TF-IDF cosine rank fusion, not the full local neural retrieval stack.",
+      "Numbered evidence excerpts ground coaching responses; validated study-plan schemas and deterministic fallbacks help handle model failures. Regression checks cover retrieval, isolation, OCR and schema handling."
     ],
-    "note": "The frontend preview supports sample-data browsing. Full AI functionality requires the configured Python backend, retrieval store and local model.",
+    "note": "Local and hosted pipelines differ. Sign-in and configured server-side Groq credentials are required for hosted AI. Grounding scores are heuristic, and offline tests do not guarantee factual accuracy or live model quality. The screenshot is a sample-data preview.",
     "links": [
       [
-        "Open frontend preview",
+        "Open live demo",
         "https://careerpilot-ai-three-virid.vercel.app"
       ],
       [
         "Explore source",
         "https://github.com/pallavivhalgade/CareerPilotAI"
+      ],
+      [
+        "Read architecture and evaluation",
+        "https://github.com/pallavivhalgade/CareerPilotAI#careerpilot-ai-20-upgrade"
       ]
     ]
   },
@@ -82,6 +87,10 @@ const projects = {
       [
         "Explore source",
         "https://github.com/pallavivhalgade/AI-Based-Driver-Fatigue-and-Distraction-Detection"
+      ],
+      [
+        "Download Android APK v1.3.0",
+        "https://github.com/pallavivhalgade/AI-Based-Driver-Fatigue-and-Distraction-Detection/releases/download/v1.3.0/DriverGuard-AI-v1.3.0.apk"
       ],
       [
         "View Android releases",

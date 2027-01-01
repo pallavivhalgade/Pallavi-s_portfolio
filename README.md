@@ -35,4 +35,4 @@ The SmartCache entry reflects both fictional tenants, grounded Groq response pla
 reviewed semantic reuse and bounded tenant-specific connection pools. Its details link
 to the [current architecture and verification record](https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/MAINTENANCE_2026-12-30.md).
 The 340 checks and 120-request workload are offline regression evidence, not independent
-accuracy or hosted capacity measurements. Other portfolio projects are unchanged.
+accuracy or hosted capacity measurements. The portfolio now also highlights CareerPilot AI 2.0 with its verified hosted demo, separates hosted lexical retrieval from the full local neural RAG stack, and aligns GritzNova experience and résumé links with the current approved GenAI résumé. The SmartCache evidence and DriverGuard source/release links remain intact.
