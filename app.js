@@ -98,30 +98,9 @@ const projects = {
       ]
     ]
   },
-  "interview": {
-    "title": "Interview Prep Agent",
-    "label": "04 / LLM + NLP · INTERVIEW PREPARATION",
-    "description": "A Python application that uses a resume and target job description to make interview preparation more focused.",
-    "features": [
-      "Resume–job semantic matching with Sentence Transformers and cosine similarity.",
-      "Groq LLM integration for requirements, interview questions, skill gaps and preparation plans.",
-      "A Streamlit interface with PDF/DOCX parsing and downloadable preparation reports."
-    ],
-    "note": "Generated guidance should be checked against the candidate’s actual experience and target role.",
-    "links": [
-      [
-        "Open application",
-        "https://interview-prep-agent-94gjmmzu9q3w9gp4by8uan.streamlit.app/"
-      ],
-      [
-        "Explore source",
-        "https://github.com/pallavivhalgade/interview-prep-agent"
-      ]
-    ]
-  },
   "health": {
     "title": "Smart Health Appointment",
-    "label": "05 / DJANGO · INTERNSHIP PROJECT",
+    "label": "04 / DJANGO · INTERNSHIP PROJECT",
     "description": "A healthcare appointment-booking application developed during my Python and Django internship at Manasvi Tech Solutions.",
     "features": [
       "Patient and doctor dashboards support appointment booking and management.",
@@ -137,23 +116,6 @@ const projects = {
       [
         "Open application",
         "https://smart-health-appointment-1.onrender.com"
-      ]
-    ]
-  },
-  "learnmate": {
-    "title": "LearnMate",
-    "label": "06 / IBM CLOUD · LEARNING PATHWAYS",
-    "description": "An AI learning-path advisor developed during the Edunet Foundation AI & Cloud internship, leveraging IBM SkillsBuild and IBM Cloud.",
-    "features": [
-      "IBM watsonx and Granite foundation models support personalized course recommendations.",
-      "Conversational prompts capture students’ interests, learning goals and current skill levels.",
-      "A course-document vector index provides learning context for roadmap recommendations."
-    ],
-    "note": "The cloud workflow requires an appropriate IBM Cloud configuration. The artwork illustrates the workflow; it is not an application screenshot.",
-    "links": [
-      [
-        "Explore source",
-        "https://github.com/pallavivhalgade/learnmate-watsonx"
       ]
     ]
   }

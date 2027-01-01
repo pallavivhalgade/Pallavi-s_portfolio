@@ -1,0 +1,28 @@
+/* Refined, restrained motion on the existing warm editorial portfolio. */
+@media(prefers-reduced-motion:no-preference){
+  @keyframes portfolio-rise {from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+  @keyframes portrait-arrive {from{opacity:0;translate:0 10px;scale:.985}to{opacity:1;translate:0 0;scale:1}}
+  .hero-body>.hello,.creative-masthead,.hero-statement,.hero-body>.intro,.hero-actions,.hero-footer{animation:portfolio-rise .66s cubic-bezier(.22,.72,.22,1) both}
+  .creative-masthead{animation-delay:60ms}.hero-statement{animation-delay:125ms}.hero-body>.intro{animation-delay:175ms}.hero-actions{animation-delay:235ms}.hero-footer{animation-delay:280ms}
+  .portrait-composition{animation:portrait-arrive .84s cubic-bezier(.18,.77,.25,1) 80ms both}
+  .effects-ready [data-reveal]{transform:none;translate:0 12px;transition:opacity .64s cubic-bezier(.22,.72,.22,1),translate .64s cubic-bezier(.22,.72,.22,1),border-color .22s,box-shadow .22s}
+  .effects-ready [data-reveal].is-visible,.effects-ready [data-reveal]:focus-within{opacity:1;translate:0 0;transform:none}
+  .effects-ready .project-card:nth-child(even),.effects-ready .certificate-card:nth-child(even){transition-delay:45ms}
+  .effects-ready .project-card:focus-within,.effects-ready .certificate-card:focus-within{transition-delay:0ms}
+  .reading-progress{height:3px;background:linear-gradient(90deg,var(--accent),var(--green))}
+  .dialog-inner{animation:portfolio-rise .24s cubic-bezier(.2,.75,.25,1) both}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .effects-ready .project-card.is-visible:hover,.effects-ready .certificate-card.is-visible:hover{translate:0 -3px;box-shadow:0 12px 28px color-mix(in srgb,var(--ink) 8%,transparent);transition-delay:0ms}
+  .button:hover,.contact-card:hover .contact-arrow{translate:0 -2px}
+  .project-discover:hover span,.project-source:hover span{display:inline-block;translate:2px -2px;transition:translate .18s ease-out}
+}
+@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+  .hero-body>.hello,.creative-masthead,.hero-statement,.hero-body>.intro,.hero-actions,.hero-footer,.portrait-composition{animation-duration:.4s;animation-delay:0ms}
+  .effects-ready [data-reveal]{translate:0 6px;transition-duration:.4s}
+  .effects-ready [data-reveal].is-visible,.effects-ready [data-reveal]:focus-within{translate:0 0}
+}
+@media(prefers-reduced-motion:reduce){
+  .effects-ready [data-reveal],.effects-ready [data-reveal].is-visible{opacity:1;translate:none;scale:none;transform:none;animation:none;transition:none}
+}
+

@@ -6,7 +6,7 @@ A responsive portfolio covering Generative AI, agentic workflows, Python develop
 
 ## Editing
 
-- `index.html`: profile, six projects, experience, eighteen linked skills and seven credential entries.
+- `index.html`: profile, four projects, experience, eighteen linked skills and five selected credential entries.
 - `beige.css`: current ivory, sand and espresso visual system; serif headings, self-hosted Inter, responsive layouts and warm light/dark themes.
 - `project-models.css`: code-native project illustrations.
 - `app.js`: project dialogs, navigation, theme and contact interactions.
@@ -36,3 +36,5 @@ reviewed semantic reuse and bounded tenant-specific connection pools. Its detail
 to the [current architecture and verification record](https://github.com/pallavivhalgade/smartcache-ai/blob/main/evaluation/MAINTENANCE_2026-12-30.md).
 The 340 checks and 120-request workload are offline regression evidence, not independent
 accuracy or hosted capacity measurements. The portfolio now also highlights CareerPilot AI 2.0 with its verified hosted demo, separates hosted lexical retrieval from the full local neural RAG stack, and aligns GritzNova experience and résumé links with the current approved GenAI résumé. The SmartCache evidence and DriverGuard source/release links remain intact.
+
+Public GitHub activity is shown as a dated rolling 365-day snapshot, validated against the official public contribution calendar. The daily refresh workflow updates only the JSON snapshot; the site loads it directly with a bundled fallback and a stale-data label.
